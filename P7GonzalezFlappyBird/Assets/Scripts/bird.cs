@@ -31,6 +31,7 @@ public class bird : MonoBehaviour
 
     void OnCollisionEnter2D()
     {
+        rb2d.velocity = Vector2.zero;
         isDead = true;
         anim.SetTrigger("die");
         GameController.instance.BirdDied();
